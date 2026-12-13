@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/nuha-samson/Leetcode_problems/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nuha-samson/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/nuha-samson/Leetcode_problems/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/nuha-samson/Leetcode_problems/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/nuha-samson/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/nuha-samson/Leetcode_problems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/nuha-samson/Leetcode_problems/tree/master/0219-contains-duplicate-ii) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/nuha-samson/Leetcode_problems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/nuha-samson/Leetcode_problems/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/nuha-samson/Leetcode_problems/tree/master/0168-excel-sheet-column-title) |
+| [0204-count-primes](https://github.com/nuha-samson/Leetcode_problems/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/nuha-samson/Leetcode_problems/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/nuha-samson/Leetcode_problems/tree/master/0412-fizz-buzz) |
 | [0633-sum-of-square-numbers](https://github.com/nuha-samson/Leetcode_problems/tree/master/0633-sum-of-square-numbers) |
@@ -290,4 +292,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/nuha-samson/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nuha-samson/Leetcode_problems/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nuha-samson/Leetcode_problems/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nuha-samson/Leetcode_problems/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nuha-samson/Leetcode_problems/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nuha-samson/Leetcode_problems/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
