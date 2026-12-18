@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/nuha-samson/Leetcode_problems/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/nuha-samson/Leetcode_problems/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/nuha-samson/Leetcode_problems/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/nuha-samson/Leetcode_problems/tree/master/0338-counting-bits) |
 | [0832-flipping-an-image](https://github.com/nuha-samson/Leetcode_problems/tree/master/0832-flipping-an-image) |
 ## Depth-First Search
 |  |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nuha-samson/Leetcode_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0338-counting-bits](https://github.com/nuha-samson/Leetcode_problems/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/nuha-samson/Leetcode_problems/tree/master/0392-is-subsequence) |
 ## Union-Find
 |  |
