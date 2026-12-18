@@ -1,6 +1,6 @@
 class Solution:
-    def missingNumber(self, nums: List[int]) -> int:
-        if len(nums) == max(nums):
-            arr = set(range(len(nums)+1))-set(nums)
-            return arr.pop()           
-        return max(nums) + 1
+    def missingNumber(self, nums: list[int]) -> int:
+        r = len(nums)
+        for i in range(len(nums)):
+            r ^= i ^ nums[i]
+        return r
