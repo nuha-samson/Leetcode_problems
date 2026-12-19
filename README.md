@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/nuha-samson/Leetcode_problems/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/nuha-samson/Leetcode_problems/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/nuha-samson/Leetcode_problems/tree/master/0338-counting-bits) |
+| [0461-hamming-distance](https://github.com/nuha-samson/Leetcode_problems/tree/master/0461-hamming-distance) |
 | [0832-flipping-an-image](https://github.com/nuha-samson/Leetcode_problems/tree/master/0832-flipping-an-image) |
 ## Depth-First Search
 |  |
